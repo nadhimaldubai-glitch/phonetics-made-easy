@@ -22,6 +22,12 @@ a.card:hover { transform:translateY(-2px); border-color:var(--unit); }
 audio { width:100%; height:40px; }
 .back { display:inline-block; margin-bottom:14px; color:var(--unit); font-weight:700; text-decoration:none; font-size:14px; }
 footer { margin-top:24px; text-align:center; font-size:12.5px; color:var(--mute); }
+
+html { scroll-behavior: smooth; }
+.track { scroll-margin-top: 24px; transition: box-shadow .25s ease, border-color .25s ease, background-color .25s ease; }
+.track:target { border: 2.5px solid #4329B8; background: #F5F2FF; box-shadow: 0 0 0 6px rgba(67,41,184,0.16), 0 10px 26px rgba(67,41,184,0.14); }
+.track:target .badge { background: #4329B8; }
+
 </style>
 </head>
 <body>
